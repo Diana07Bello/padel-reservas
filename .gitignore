@@ -1,0 +1,19 @@
+# Node.js
+node_modules/
+dist/
+build/
+coverage/
+*.log
+.env*
+
+# SQLite
+*.db
+*.db-journal
+
+# IDEs/System
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+.vscode/
+.idea/
