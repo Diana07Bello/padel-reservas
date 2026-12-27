@@ -33,3 +33,4 @@
 
 - Initial validation passes. All user requirements from the prompt were translated into testable functional requirements and user stories.
 - No [NEEDS CLARIFICATION] markers were needed as reasonable defaults were applied (e.g., assuming server time for validation, 1-hour blocks).
+- **Session 2026-12-26 Update**: Clarified cancellation policy (24h lead time), operating hours (06:00-23:00), and privacy (anonymous reservations).
